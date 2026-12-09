@@ -210,7 +210,7 @@ Si votre système demande de réduire les animations, le fond reste fixe et les 
 | Linux : le navigateur ne s’ouvre pas | Ouvrez vous-même <http://127.0.0.1:5317> (le paquet `xdg-utils` gère l’ouverture automatique). |
 
 Sécurité : le serveur n’écoute que sur `127.0.0.1` (votre ordinateur). Il refuse les connexions venant
-d’autres appareils et les requêtes envoyées par d’autres sites web.
+d’autres appareils et les requêtes envoyées par d’autres sites web...
 
 ---
 
